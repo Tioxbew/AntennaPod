@@ -175,7 +175,6 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:importantForAccessibility="no"
-                android:ellipsize="end"
                 android:textAlignment="viewStart"
                 style="@style/AntennaPod.TextView.FeedListItemPrimaryTitle"
                 tools:text="@sample/episodes.json/data/title" />
