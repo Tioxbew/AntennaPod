@@ -6,14 +6,14 @@
     <dimen name="text_size_navdrawer">16sp</dimen>
     <dimen name="text_size_large">22sp</dimen>
     <dimen name="thumbnail_length_itemlist">56dp</dimen>
-    <dimen name="thumbnail_length_queue_item">56dp</dimen>
+    <dimen name="thumbnail_length_queue_item">0dp</dimen>
     <dimen name="thumbnail_length_navlist">40dp</dimen>
     <dimen name="listitem_iconwithtext_height">48dp</dimen>
     <dimen name="listitem_iconwithtext_textleftpadding">16dp</dimen>
 
-    <dimen name="listitem_threeline_textleftpadding">16dp</dimen>
+    <dimen name="listitem_threeline_textleftpadding">0dp</dimen>
     <dimen name="listitem_threeline_textrightpadding">8dp</dimen>
-    <dimen name="listitem_threeline_verticalpadding">6dp</dimen>
+    <dimen name="listitem_threeline_verticalpadding">0dp</dimen>
 
     <dimen name="list_vertical_padding">8dp</dimen>
     <dimen name="listitem_icon_leftpadding">16dp</dimen>
